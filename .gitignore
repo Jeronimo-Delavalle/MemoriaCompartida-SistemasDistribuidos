@@ -1,0 +1,15 @@
+# Compilados y binarios
+*.o
+*.out
+test_mem
+
+# Python / entornos
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Editor / sistema
+.vscode/
+.DS_Store
+Thumbs.db
